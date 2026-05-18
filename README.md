@@ -1,6 +1,6 @@
 # GPU Asset Equity Gap Simulator
 
-Developed by **Aureum Frontiers Research**. This tool serves as the open-source quantitative layer accompanying our flagship paper: *The $1.5 Trillion Duration Mismatch: Navigating the 36-Month Obsolescence Trap in AI Infrastructure.*
+Developed by **Aureum Frontiers Research**. This tool serves as the open-source quantitative layer accompanying our flagship paper: *The AI Infrastructure Debt Crisis: Navigating the Equity Mismatch*
 
 ---
 
